@@ -1,0 +1,6 @@
+{
+  "name": "Aastha's Beauty – Jalgaon",
+  "description": "Modern beauty salon in Adarsh Nagar, Jalgaon offering haircuts, facials, waxing, eyebrow shaping, bridal makeup, and pre-bridal care with WhatsApp appointment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
